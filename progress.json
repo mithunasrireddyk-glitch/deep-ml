@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T04:27:29.290Z",
+  "generated_at": "2026-12-23T04:33:53.733Z",
   "items": {
     "problem:4": {
       "kind": "problem",
@@ -39,6 +39,19 @@
       "last_pushed_at": "2026-12-23T04:27:49.122Z",
       "language": "python",
       "lines": 7
+    },
+    "problem:14": {
+      "kind": "problem",
+      "id": "14",
+      "title": "Linear Regression Using Normal Equation",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/14",
+      "path": "problems/0014-linear-regression-using-normal-equation",
+      "first_solved_at": "2026-12-23T04:34:13.709Z",
+      "last_pushed_at": "2026-12-23T04:34:13.709Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
