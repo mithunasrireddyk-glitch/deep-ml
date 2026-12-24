@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**5** solved · 4 problems · 0 labs · 0 math · 1 intuition
+**6** solved · 4 problems · 0 labs · 0 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -21,6 +21,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [As the crow flies](https://www.deep-ml.com/intuition/as-the-crow-flies) | easy | 2026-12-24 | [solution](intuition/as-the-crow-flies-as-the-crow-flies) |
 | [Yes or no chances](https://www.deep-ml.com/intuition/yes-or-no) | easy | 2026-12-23 | [solution](intuition/yes-or-no-yes-or-no-chances) |
 
 ---
